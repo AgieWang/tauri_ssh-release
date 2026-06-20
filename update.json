@@ -1,0 +1,43 @@
+{
+  "version": "0.1.3",
+  "notes": "See the assets to download and install this version.",
+  "pub_date": "2026-06-20T17:44:47.964Z",
+  "platforms": {
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdmhETWptdU1DTUlCeEN1N2hHVVgwTEhLSzRlbWN4LzlxOGJVNXFGcTJGSHNBYVRrM2FWNVhlckNsVVNKbGNxYW9xR2liYWZMMVFoTzQvT2JUZVBGbkZWRytpeVB6V1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzgxOTc2NDQyCWZpbGU6VGF1cmkgU1NILmFwcC50YXIuZ3oKRWwwQ1NOS2Y3VXlNbjI1QnNHdk1xdE5mb055U2dNdDU3UjZ3WTlzTVg1U29VSjk3ODdtUWp4M1ptRVlLTGt2dHA4WjNaMWtFR0pjSGRLellZMHdFQXc9PQo=",
+      "url": "https://github.com/AgieWang/tauri_ssh-release/releases/download/v0.1.4/Tauri.SSH_x64.app.tar.gz"
+    },
+    "darwin-x86_64-app": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdmhETWptdU1DTUlCeEN1N2hHVVgwTEhLSzRlbWN4LzlxOGJVNXFGcTJGSHNBYVRrM2FWNVhlckNsVVNKbGNxYW9xR2liYWZMMVFoTzQvT2JUZVBGbkZWRytpeVB6V1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzgxOTc2NDQyCWZpbGU6VGF1cmkgU1NILmFwcC50YXIuZ3oKRWwwQ1NOS2Y3VXlNbjI1QnNHdk1xdE5mb055U2dNdDU3UjZ3WTlzTVg1U29VSjk3ODdtUWp4M1ptRVlLTGt2dHA4WjNaMWtFR0pjSGRLellZMHdFQXc9PQo=",
+      "url": "https://github.com/AgieWang/tauri_ssh-release/releases/download/v0.1.4/Tauri.SSH_x64.app.tar.gz"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdmhETWptdU1DTUxQVldlSXBpZVlEVFI0YTVrRElRMkxDaEgvL1BCNXVKZzNZK0tHRVZsNTV4M1I0TTZKREs2WnBubnhrVFpFMUFGUnpaajhSeWNFYXZxWUdDdGxQK0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzgxOTc2NjM4CWZpbGU6VGF1cmkgU1NILmFwcC50YXIuZ3oKWllRaDZZOW1wdVF6aTFGcmlQaDF3elBFMjdrYXdOQjIyMnZEdEhLb3hlWmZ6a1FrdlY5TFpQNnY1RjJXdHN6NjdrSHNjZHZ4M2QwTS9MZGJIcUwzRGc9PQo=",
+      "url": "https://github.com/AgieWang/tauri_ssh-release/releases/download/v0.1.4/Tauri.SSH_aarch64.app.tar.gz"
+    },
+    "darwin-aarch64-app": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdmhETWptdU1DTUxQVldlSXBpZVlEVFI0YTVrRElRMkxDaEgvL1BCNXVKZzNZK0tHRVZsNTV4M1I0TTZKREs2WnBubnhrVFpFMUFGUnpaajhSeWNFYXZxWUdDdGxQK0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzgxOTc2NjM4CWZpbGU6VGF1cmkgU1NILmFwcC50YXIuZ3oKWllRaDZZOW1wdVF6aTFGcmlQaDF3elBFMjdrYXdOQjIyMnZEdEhLb3hlWmZ6a1FrdlY5TFpQNnY1RjJXdHN6NjdrSHNjZHZ4M2QwTS9MZGJIcUwzRGc9PQo=",
+      "url": "https://github.com/AgieWang/tauri_ssh-release/releases/download/v0.1.4/Tauri.SSH_aarch64.app.tar.gz"
+    },
+    "linux-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdmhETWptdU1DTURsS0xsY01XOEM0em4yeTlMQnNjQVpvYXNyUS9rV05tRUx1Rmc5NVpEenUyOE9NWUVYVTcwOFJ0dDQvem0wTjMzMTBTUUIzSElkNFA2VkJVNHB4MFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzgxOTc2ODcxCWZpbGU6VGF1cmkgU1NIXzAuMS4zX2FtZDY0LkFwcEltYWdlLnRhci5negpkZlFlMmJSd1J4cFJ4SDRtd056cEd2SHhYblhTbE1GalppV09QbVpPRDI2cGlQUERFTHlZeDZwTjhzRVZ4ZlF4UnJHSjJNR0x1RlpLNWVVUU0zNElBQT09Cg==",
+      "url": "https://github.com/AgieWang/tauri_ssh-release/releases/download/v0.1.4/Tauri.SSH_0.1.3_amd64.AppImage.tar.gz"
+    },
+    "linux-x86_64-appimage": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdmhETWptdU1DTURTY2E5bEI2U0FzSGRwd09VRDR5WWl6ZWNCRHJ5U3JTa2o4ZnhmRTUvTE40eFFlbEJXNjhwOCtBc0NHNDU4bnFGRlZQa3pDaHRmbzd1ZEJGNHNVYWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzgxOTc2ODcxCWZpbGU6VGF1cmkgU1NIXzAuMS4zX2FtZDY0LkFwcEltYWdlCmpCUUhHOEtPSFdaZzFMKytmSzFiL2UxKzlVTno2YlhCSWxCYWhYWlduaGVWWUxGQWNLTUt3QllScSs3Q1l6MFc4clpjWFBySkhqTlFGRkg2YmdUQ0FBPT0K",
+      "url": "https://github.com/AgieWang/tauri_ssh-release/releases/download/v0.1.4/Tauri.SSH_0.1.3_amd64.AppImage"
+    },
+    "linux-x86_64-deb": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdmhETWptdU1DTUlqaGUzZDJrWHd2MlVPWEd5c20xbFI0Y09ybk9vV2hFY01DbUp3RkRMNlNOQWpoK0FGOTdZQjZrV1ptZjBOcllucTR3SkFBNDQvRjZveXhKenZiU0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzgxOTc2ODcxCWZpbGU6VGF1cmkgU1NIXzAuMS4zX2FtZDY0LmRlYgpQUDh4UCtWc2YvcnMzSmtZMGhzVTFTQ3l2d3VuN2ErQmxBSW9WNmg5NldJTk8rNTU3OC85dFVuV2hZUUs1azJkK1hwM0pQRUEwM1lRUm16a3lmWTBBQT09Cg==",
+      "url": "https://github.com/AgieWang/tauri_ssh-release/releases/download/v0.1.4/Tauri.SSH_0.1.3_amd64.deb"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdmhETWptdU1DTVBhNFg0NEJZZmR2OVNaNi9PZlp1YitYYi9oQjVVK0l6TytCMWRQL0ZQSnBIQWZpQlYwRnNrbS93MURiQ3h0MnJnNkpwdzdIbk5CWGFkbTNWYk93WFE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzgxOTc3NDg0CWZpbGU6VGF1cmkgU1NIXzAuMS4zX3g2NC1zZXR1cC5uc2lzLnppcApXRkpVaThpeXl0SVA1MGtQa29FY1dDOWdIa1NuOGpFWmNpVUp0ZDFjZzFsWjNvS1ViNjdDbjdKbC9vRjlud2hmdUpzWXZiYzZWMll0VVlRa3BBTUVDdz09Cg==",
+      "url": "https://github.com/AgieWang/tauri_ssh-release/releases/download/v0.1.4/Tauri.SSH_0.1.3_x64-setup.nsis.zip"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdmhETWptdU1DTUkxSm1RdEc0ZVpIZk01S25xek1LcE9LZEhlQUFoNmk3WlR2aE5tR3poaWFsclQ5dDR3eWY2bkVTSFlabjNJMkRiMnk3cDl5eHh6a1ZVQ1lWdmdkcWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzgxOTc3NDg0CWZpbGU6VGF1cmkgU1NIXzAuMS4zX3g2NC1zZXR1cC5leGUKaHFremo2SUEwV0lFbUc1bkQwMHlsT1ZoSlR5dW5rMUdUTW5JQ215ckdieEpUNFBVei9VeGhOU0NVellBNlN0aytyNFFQcmM0aVppbk1kWXhFeURsRGc9PQo=",
+      "url": "https://github.com/AgieWang/tauri_ssh-release/releases/download/v0.1.4/Tauri.SSH_0.1.3_x64-setup.exe"
+    }
+  }
+}
